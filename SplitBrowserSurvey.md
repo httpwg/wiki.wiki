@@ -19,3 +19,7 @@ Split browser; uses [Google Data Compression Proxy](https://developer.chrome.com
 
 Currently, the user needs to opt in through configuration. Usage statistics are therefore difficult to gather.
 
+
+## [Amazon Silk](http://en.wikipedia.org/wiki/Amazon_Silk)
+
+Split browser; said to use SPDY to talk to Amazon cloud services.
