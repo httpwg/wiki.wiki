@@ -2,9 +2,15 @@ _This page is a survey of "split browsers" - i.e., browsers that connect through
 
 ## [Opera Mini](http://www.opera.com/mobile/mini/iphone)
 
-Split browser; uses [Opera Turbo](http://www.opera.com/turbo). "When you enable Opera Turbo, the pages you request are passed through one of Opera's data-saving servers." " If you browse a secure site, like your bank or email, Opera Turbo stays out of the way. Your sensitive data is sent directly between your device and the secure site."
+Browser is on Opera's machines; proprietary protocol between the handset and those machines. TLS is therefore terminated on Opera's machines; a separate form of encryption is used to the handset.
 
-* #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
+* Opera is #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
+
+## [Opera Turbo](http://www.opera.com/turbo)
+
+Split browser technology; used by Opera Mobile, Opera Browser (opt in), etc.
+
+"When you enable Opera Turbo, the pages you request are passed through one of Opera's data-saving servers." " If you browse a secure site, like your bank or email, Opera Turbo stays out of the way. Your sensitive data is sent directly between your device and the secure site."
 
 ## [UCBrowser](http://www.ucweb.com/ucbrowser/)
 
