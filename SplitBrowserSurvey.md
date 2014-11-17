@@ -16,7 +16,7 @@ Split browser technology; used by Opera Mobile, Opera Browser (opt in), etc.
 
 Split browser; does not appear to MITM TLS.
 
-* #1 desktop, mobile **or** tablet browser in **India**, with a [26.5% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201410-201410-bar).
+* #1 desktop, mobile **or** tablet browser in **India**, with a [26.5% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201410-201410-bar). Leads mobile there with a [37.5% market share](http://gs.statcounter.com/#mobile_browser-IN-monthly-201410-201410-bar).
 * #1 mobile browser in **China**, neck-and-neck with Android with a [36% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201310-201410).
 
 ## Google Chrome (Mobile)
@@ -40,6 +40,5 @@ Number 4 mobile browser in China, with a nearly [9% market share](http://gs.stat
 ## [Yandex Browser](http://browser.yandex.com/mobile/)
 
 Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turbo.xml)" uses Yandex servers for recompression, etc.
-
 
 
