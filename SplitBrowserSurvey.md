@@ -29,3 +29,17 @@ Currently, the user needs to opt in through configuration. Usage statistics are 
 ## [Amazon Silk](http://en.wikipedia.org/wiki/Amazon_Silk)
 
 Split browser; said to use SPDY to talk to Amazon cloud services.
+
+
+## [QQ Browser]()
+
+Appears to be a split browser, based upon third-party statements.
+
+#4 mobile browser in China, with a nearly [9% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201410-201410-bar).
+
+## [Yandex Browser](http://browser.yandex.com/mobile/)
+
+Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turbo.xml)" uses Yandex servers for recompression, etc.
+
+
+
