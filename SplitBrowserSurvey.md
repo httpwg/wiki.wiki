@@ -35,7 +35,7 @@ Split browser; said to use SPDY to talk to Amazon cloud services.
 
 Appears to be a split browser, based upon third-party statements.
 
-#4 mobile browser in China, with a nearly [9% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201410-201410-bar).
+Number 4 mobile browser in China, with a nearly [9% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201410-201410-bar).
 
 ## [Yandex Browser](http://browser.yandex.com/mobile/)
 
