@@ -1,5 +1,11 @@
 _This page is a survey of "split browsers" - i.e., browsers that connect through pre-configured network services, usually to improve performance or reduce data transfer._
 
+Interesting questions to answer, if possible:
+* Does the split browser MITM TLS connections?
+* Is it selective about when it splits -- e.g., just on mobile networks, just when bandwidth is limited?
+* What documentation is there about privacy/security?
+
+
 ## [Opera Mini](http://www.opera.com/mobile/mini/iphone)
 
 Browser is on Opera's machines; proprietary protocol between the handset and those machines. TLS is therefore terminated on Opera's machines; a separate form of encryption is used to the handset.
