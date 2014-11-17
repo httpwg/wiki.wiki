@@ -21,7 +21,7 @@ Split browser; does not appear to MITM TLS.
 
 ## Google Chrome (Mobile)
 
-Split browser; uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). 
+Split browser; uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Documentation claims not to MITM TLS.
 
 Currently, the user needs to opt in through configuration. Usage statistics are therefore difficult to gather.
 
