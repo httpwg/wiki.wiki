@@ -41,4 +41,6 @@ Number 4 mobile browser in China, with a nearly [9% market share](http://gs.stat
 
 Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turbo.xml)" uses Yandex servers for recompression, etc.
 
+## [Mozilla Janus](https://wiki.mozilla.org/Mobile/Janus)
 
+Split browser project at Mozilla; still in planning phase (?).
