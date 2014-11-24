@@ -74,6 +74,12 @@ Split browser project at Mozilla; still in planning phase (?).
 * Selective - ???
 * Privacy Docs - ???
 
+## [Puffin Browser](http://www.puffinbrowser.com/)
+
+* MITM - ???
+* Selective - ???
+* Privacy Docs - ???
+
 ----
 
 # Other Info about Split-Browsers
