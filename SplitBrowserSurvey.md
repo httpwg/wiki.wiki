@@ -10,7 +10,11 @@ Interesting questions to answer, if possible:
 
 Browser is on Opera's machines; proprietary protocol between the handset and those machines. TLS is therefore terminated on Opera's machines; a separate form of encryption is used to the handset.
 
-* Opera is #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
+* MITM - yes
+* Selective - ??? 
+* Privacy Docs - http://www.opera.com/privacy#mini
+
+Opera is #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
 
 ## [Opera Turbo](http://www.opera.com/turbo)
 
@@ -18,24 +22,39 @@ Split browser technology; used by Opera Mobile, Opera Browser (opt in), etc.
 
 "When you enable Opera Turbo, the pages you request are passed through one of Opera's data-saving servers." " If you browse a secure site, like your bank or email, Opera Turbo stays out of the way. Your sensitive data is sent directly between your device and the secure site."
 
+* MITM - apparently not
+* Selective - ??? 
+* Privacy Docs - http://www.opera.com/privacy#turbo
+
 ## [UCBrowser](http://www.ucweb.com/ucbrowser/)
 
-Split browser; does not appear to MITM TLS.
+* MITM - ???
+* Selective - ???
+* Privacy docs - ???
 
-* #1 desktop, mobile **or** tablet browser in **India**, with a [26.5% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201410-201410-bar). Leads mobile there with a [37.5% market share](http://gs.statcounter.com/#mobile_browser-IN-monthly-201410-201410-bar).
-* #1 mobile browser in **China**, neck-and-neck with Android with a [36% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201310-201410).
+Number one desktop, mobile **or** tablet browser in **India**, with a [26.5% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201410-201410-bar). Leads mobile there with a [37.5% market share](http://gs.statcounter.com/#mobile_browser-IN-monthly-201410-201410-bar).
+
+Number one mobile browser in **China**, neck-and-neck with Android with a [36% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201310-201410).
 
 ## Google Chrome (Mobile)
 
-Split browser; uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Documentation claims not to MITM TLS.
+Uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Documentation claims not to MITM TLS.
 
 Currently, the user needs to opt in through configuration. Usage statistics are therefore difficult to gather.
 
+* MITM - apparently not
+* Selective - ???
+* Privacy Docs - somewhere in https://www.google.com/intl/en/chrome/browser/privacy/ ???
 
 ## [Amazon Silk](http://en.wikipedia.org/wiki/Amazon_Silk)
 
 Split browser; said to use SPDY to talk to Amazon cloud services.
 
+"Amazon Silk routes secure (SSL) web page requests directly from your computer to origin servers so they do not pass through Amazon servers. "
+
+* MITM - apparently not
+* Selective - ???
+* Privacy Docs - http://www.amazon.com/gp/help/customer/display.html/?nodeId=200775270
 
 ## [QQ Browser]()
 
@@ -51,9 +70,12 @@ Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turb
 
 Split browser project at Mozilla; still in planning phase (?).
 
+* MITM - they hope not
+* Selective - ???
+* Privacy Docs - ???
+
 ----
 
 # Other Info about Split-Browsers
 
 * [Interesting attack using split browsers](http://arstechnica.com/security/2012/11/hack-could-let-browsers-use-cloud-to-carry-out-big-attacks-on-the-cheap/) - using them for more general computing a la map reduce
-
