@@ -36,6 +36,12 @@ Number one desktop, mobile **or** tablet browser in **India**, with a [26.5% mar
 
 Number one mobile browser in **China**, neck-and-neck with Android with a [36% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201310-201410).
 
+## [UC Browser Mini](https://play.google.com/store/apps/details?id=com.uc.browser.en)
+
+Suspected to be a competitor to Opera Mini (i.e., it terminates TLS).
+
+10,000,000 to 50,000,000 installs on Android 
+
 ## Google Chrome (Mobile)
 
 Uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Documentation claims not to MITM TLS.
