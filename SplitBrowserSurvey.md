@@ -50,3 +50,10 @@ Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turb
 ## [Mozilla Janus](https://wiki.mozilla.org/Mobile/Janus)
 
 Split browser project at Mozilla; still in planning phase (?).
+
+----
+
+# Other Info about Split-Browsers
+
+* [Interesting attack using split browsers](http://arstechnica.com/security/2012/11/hack-could-let-browsers-use-cloud-to-carry-out-big-attacks-on-the-cheap/) - using them for more general computing a la map reduce
+
