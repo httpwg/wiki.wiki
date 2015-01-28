@@ -4,4 +4,4 @@ It's for unattached WG-related projects or information; if a draft or project ha
 
 Its content includes:
 
-* WatchList - draft specifications we're watching, and might adopt (or not)
+* [WatchList](WatchList) - draft specifications we're watching, and might adopt (or not)
