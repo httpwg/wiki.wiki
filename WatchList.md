@@ -6,3 +6,4 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv)
 * [Indicating Character Encoding and Language for HTTP Header Field Parameters](http://tools.ietf.org/html/draft-reschke-rfc5987bis)
 * [HTTP Client-Initiated Content-Encoding](http://tools.ietf.org/html/draft-reschke-http-cice)
+* [The Key HTTP Response Header Field](http://tools.ietf.org/html/draft-fielding-http-key)
