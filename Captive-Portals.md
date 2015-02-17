@@ -11,6 +11,7 @@ Beyond that, there are a few interesting problems to solve, including:
 * **Confusion** - badly deployed captive portals can confuse users as well as user agents (e.g., caches) about the identity of the site being accessed vs. the identity of the portal, e.g., when the portal cert doesn't match the requested site, or the wrong site icon gets cached.
 * **DNSSEC** - most portals respond with bogus DNS answers, which interoperate poorly with host-validating DNSSEC.
 * **TLS** - portals that attempt to intercept TLS sessions (HTTPS, IMAPS, or other) can cause certificate error messages on clients, encouraging bad practice to click through such errors.
+* **Notifications** - some networks use the same mechanisms as captive portals to notify users of account status, network downtime, emergency alerts, etc.
 
 Stakeholders in this discussion include:
 
