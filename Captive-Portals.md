@@ -1,3 +1,5 @@
+_**We're holding a [Bar BoF](https://www.ietf.org/registration/MeetingWiki/wiki/ietf92_captiveportal) at IETF92!**_
+
 [Captive Portals](http://en.wikipedia.org/wiki/Captive_portal) are a perennial source of annoyance on the Internet. 
 
 Current practice around them is fairly ad hoc; therefore, a first step at improving the situation would be to document current practice, with an eye towards encouraging alignment in behaviour.
