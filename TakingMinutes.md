@@ -4,7 +4,7 @@ You've agreed to take minutes for an HTTP Working Group meeting.
 
 We have four guidelines that will help you take excellent minutes:
 
-1. Use **Markdown**. If you're not familiar with this format, see this quick primer.
+1. Use **Markdown**. If you're not familiar with this format, see [this quick primer](https://help.github.com/articles/markdown-basics/).
 2. **Identify each topic** with a new header.
 3. **Give each speaker a new paragraph**, and identify them at the start.
 4. It's good to capture the general gist of discussion, but **it's critical to capture decisions**.
