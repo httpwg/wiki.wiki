@@ -10,4 +10,5 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status)
 * [Origin Cookies](http://tools.ietf.org/html/draft-west-origin-cookies)
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies)
+* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-nottingham-http-encryption-encoding)
 * [HTTP/1.1 to Full Standard](https://github.com/httpwg/http11bis) (issue tracking repo)
