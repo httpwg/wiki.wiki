@@ -4,7 +4,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [HTTP Client Hints](http://tools.ietf.org/html/draft-grigorik-http-client-hints) - browsers, servers, authors
 * [An HTTP Status Code to Report Legal Obstacles](http://tools.ietf.org/html/draft-tbray-http-legally-restricted-status) - crawlers, other consumers; Web sites
 * [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
-* [Indicating Character Encoding and Language for HTTP Header Field Parameters](http://tools.ietf.org/html/draft-reschke-rfc5987bis)
+* [Indicating Character Encoding and Language for HTTP Header Field Parameters](http://tools.ietf.org/html/draft-reschke-rfc5987bis) - browsers, other clients
 * [HTTP Client-Initiated Content-Encoding](http://tools.ietf.org/html/draft-reschke-http-cice)
 * [The Key HTTP Response Header Field](http://tools.ietf.org/html/draft-fielding-http-key) - caches, content authors
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status) - browsers, other clients, servers
