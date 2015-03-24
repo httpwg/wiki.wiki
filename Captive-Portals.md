@@ -11,7 +11,7 @@ Beyond that, there are a few interesting problems to solve, including:
 * **Longevity** - often, it's necessary to [repeatedly log into a captive portal](https://community.aerohive.com/aerohive/topics/ios_7_captive_portal_issues). This could be because of limitations in the portal itself, or in the OS-side detection (some implementations don't send Cookies, for example).
 * **Non-Internet Networks** - [some applications](http://forum.piratebox.cc/read.php?9,8879) and/or networks don't assume Internet access, but captive portal detection often conflates "network access" with "Internet access". This causes people to do strange workarounds.
 * **Confusion** - badly deployed captive portals can confuse users as well as user agents (e.g., caches) about the identity of the site being accessed vs. the identity of the portal, e.g., when the portal cert doesn't match the requested site, or the wrong site icon gets cached.
-* **DNS** **DNSSEC** - most portals respond with forged DNS answers, this confuses DNS resolvers and  interoperates poorly with host-validating DNSSEC resolver/application.
+* **DNS**/**DNSSEC** - most portals respond with forged DNS answers, this confuses DNS resolvers and  interoperates poorly with host-validating DNSSEC resolver/application.
 * **TLS** - portals that attempt to intercept TLS sessions (HTTPS, IMAPS, or other) can cause certificate error messages on clients, encouraging bad practice to click through such errors.
 * **Notifications** - some networks use the same mechanisms as captive portals to notify users of account status, network downtime, emergency alerts, etc.
 
