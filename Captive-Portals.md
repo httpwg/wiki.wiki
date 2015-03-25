@@ -1,4 +1,4 @@
-_**We're holding a [Bar BoF](https://www.ietf.org/registration/MeetingWiki/wiki/ietf92_captiveportal) at IETF92!**_
+_**We held a Bar BoF at IETF92, and now have a [mailing list](https://www.ietf.org/mailman/listinfo/captive-portals) -- please join!**_
 
 [Captive Portals](http://en.wikipedia.org/wiki/Captive_portal) are a perennial source of annoyance on the Internet. 
 
