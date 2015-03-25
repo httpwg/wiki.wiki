@@ -22,6 +22,10 @@ Stakeholders in this discussion include:
 * _Captive Portal vendors_ 
 * _Network operators_
 
+### Observed Behaviors
+
+* forcing user to maintain an open browser window.  This is a simple way to prevent stealing a user's connection (by an attacker sending a disassociate frame to the victim and duplicating the victim's MAC address).  This has negative side effect for non-split tunnel VPNs, or of course if the user accidentally shuts down their browser.  Note: this same technique was previously also used by EDUROAM, but EDUROAM has since switched to using 802.1x.
+
 ### References
 
 * [Mozilla tracking page](https://wiki.mozilla.org/Necko/CaptivePortal) and [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=562917)
