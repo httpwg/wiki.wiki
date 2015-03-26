@@ -10,8 +10,10 @@ Interesting questions to answer, if possible:
 
 Browser is on Opera's machines; proprietary protocol between the handset and those machines. TLS is therefore terminated on Opera's machines; a separate form of encryption is used to the handset.
 
+The Opera Mini app is a thin client only capable of rendering the proprietary OBML markup, so direct connections are impossible by design.
+
 * MITM - yes
-* Selective - ??? 
+* Selective - no
 * Privacy Docs - http://www.opera.com/privacy#mini
 
 Opera is #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
@@ -23,7 +25,7 @@ Split browser technology; used by Opera Mobile, Opera Browser (opt in), etc.
 "When you enable Opera Turbo, the pages you request are passed through one of Opera's data-saving servers." " If you browse a secure site, like your bank or email, Opera Turbo stays out of the way. Your sensitive data is sent directly between your device and the secure site."
 
 * MITM - apparently not
-* Selective - ??? 
+* Selective - configurable (can be set to only detect slow networks)
 * Privacy Docs - http://www.opera.com/privacy#turbo
 
 ## [UCBrowser](http://www.ucweb.com/ucbrowser/)
