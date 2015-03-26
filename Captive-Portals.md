@@ -25,6 +25,7 @@ Stakeholders in this discussion include:
 ### Observed Behaviors
 
 * forcing user to maintain an open browser window.  This is a simple way to prevent stealing a user's connection (by an attacker sending a disassociate frame to the victim and duplicating the victim's MAC address).  This has negative side effect for non-split tunnel VPNs, or of course if the user accidentally shuts down their browser.  Note: this same technique was previously also used by EDUROAM, but EDUROAM has since switched to using 802.1x.
+* expiring authorization, where the user needs to interact again with the portal after _NNN_ minutes.
 
 ### References
 
