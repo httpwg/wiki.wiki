@@ -36,4 +36,5 @@ Stakeholders in this discussion include:
 * [SuperUser on how Windows 7 handles network status](http://blog.superuser.com/2011/05/16/windows-7-network-awareness/)
 * [Cisco doc on interaction between WISPr and iOS captive portal detection](https://supportforums.cisco.com/sites/default/files/captive-portal-ios7-public.pdf)
 * [WISPr](http://en.wikipedia.org/wiki/WISPr) - related wifi spec
+* [HotSpot 2.0](https://en.wikipedia.org/wiki/Hotspot_(Wi-Fi)#Hotspot_2.0) - newer wifi roaming spec from wifi alliance
 * [Captive-Portal identification in DHCP / RA](http://tools.ietf.org/html/draft-wkumari-dhc-capport) - proposal to use a new DHCP option
