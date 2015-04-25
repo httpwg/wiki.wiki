@@ -14,6 +14,7 @@ Beyond that, there are a few interesting problems to solve, including:
 * **DNS**/**DNSSEC** - most portals respond with forged DNS answers, this confuses DNS resolvers and  interoperates poorly with host-validating DNSSEC resolver/application.
 * **TLS** - portals that attempt to intercept TLS sessions (HTTPS, IMAPS, or other) can cause certificate error messages on clients, encouraging bad practice to click through such errors.
 * **Notifications** - some networks use the same mechanisms as captive portals to notify users of account status, network downtime, emergency alerts, etc.
+* **Unexpected Configuration** - some captive portals rely upon DNS interception to direct users to the portal; however, not only does this cause authority and caching problems, it also doesn't work when the user has configured their own DNS server in preference to DHCP (e.g., 8.8.8.8).
 
 Stakeholders in this discussion include:
 
