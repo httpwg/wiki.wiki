@@ -8,7 +8,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status) - browsers, other clients, servers
 * [Origin Cookies](http://tools.ietf.org/html/draft-west-origin-cookies) - browsers, content authors
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
-* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption-encoding) - apps / frameworks
+* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption) - apps / frameworks
 * [HTTP/1.1 to Full Standard](https://github.com/httpwg/http11bis) (issue tracking repo)
 * [HTTP/2 Encoded Data](http://tools.ietf.org/html/draft-kerwin-http2-encoded-data) (gzip T-E)
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
