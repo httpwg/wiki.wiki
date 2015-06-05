@@ -12,3 +12,4 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [HTTP/1.1 to Full Standard](https://github.com/httpwg/http11bis) (issue tracking repo)
 * [HTTP/2 Encoded Data](http://tools.ietf.org/html/draft-kerwin-http2-encoded-data) (gzip T-E)
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
+* ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
