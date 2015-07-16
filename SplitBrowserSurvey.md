@@ -40,9 +40,13 @@ Number one mobile browser in **China**, neck-and-neck with Android with a [36% m
 
 ## [UC Browser Mini](https://play.google.com/store/apps/details?id=com.uc.browser.en)
 
-Suspected to be a competitor to Opera Mini (i.e., it terminates TLS).
+UC Browser is similar to Opera Mini. If "Speed Mode" is disabled, the browser does no proxying and instead the website is loaded into a WebView. If "Speed Mode" is enabled (which it is by default), then the rendering is done on UC's servers and passed back to the client in a proprietary format. TLS is terminated by UC's machines.
 
 10,000,000 to 50,000,000 installs on Android 
+
+* MITM - Yes
+* Selective - No
+* Privacy docs - Presumably in here http://www.ucweb.com/company/privacy/ ???
 
 ## Google Chrome (Mobile)
 
