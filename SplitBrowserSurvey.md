@@ -16,7 +16,7 @@ The Opera Mini app is a thin client only capable of rendering the proprietary OB
 * Selective - no
 * Privacy Docs - http://www.opera.com/privacy#mini
 
-Opera is #1 mobile browser in **Indonesia**, with a [32.5% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201310-201410) -- although falling rapidly.
+Opera is #1 mobile browser in **Africa**, with a [49.7% market share](http://gs.statcounter.com/#mobile_browser-af-monthly-201407-201506), and #2 mobile browser in **Indonesia** with a [23.3% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201407-201506).
 
 ## [Opera Turbo](http://www.opera.com/turbo)
 
@@ -34,9 +34,11 @@ Split browser technology; used by Opera Mobile, Opera Browser (opt in), etc.
 * Selective - ???
 * Privacy docs - ???
 
-Number one desktop, mobile **or** tablet browser in **India**, with a [26.5% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201410-201410-bar). Leads mobile there with a [37.5% market share](http://gs.statcounter.com/#mobile_browser-IN-monthly-201410-201410-bar).
+Number one desktop, mobile **or** tablet browser in **India**, with a [31.47% market share](http://gs.statcounter.com/#desktop+mobile+tablet-browser-IN-monthly-201407-201506). Leads mobile there with a [47.49% market share](http://gs.statcounter.com/#mobile_browser-IN-monthly-201407-201506).
 
-Number one mobile browser in **China**, neck-and-neck with Android with a [36% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201310-201410).
+Number one mobile browser in **China**, neck-and-neck with Android with a [37.24% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201407-201506).
+
+Number one mobile browser in **Indonesia**, with [34.38% market share](http://gs.statcounter.com/#mobile_browser-ID-monthly-201407-201506) -- and rapidly increasing.
 
 ## [UC Browser Mini](https://play.google.com/store/apps/details?id=com.uc.browser.en)
 
@@ -72,7 +74,7 @@ Split browser; said to use SPDY to talk to Amazon cloud services.
 
 Appears to be a split browser, based upon third-party statements.
 
-Number 4 mobile browser in China, with a nearly [9% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201410-201410-bar).
+Number 4 mobile browser in China, with a nearly [9% market share](http://gs.statcounter.com/#mobile_browser-CN-monthly-201407-201506).
 
 ## [Yandex Browser](http://browser.yandex.com/mobile/)
 
