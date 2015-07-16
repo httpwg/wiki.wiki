@@ -84,9 +84,13 @@ Split browser project at Mozilla.
 
 ## [Puffin Browser](http://www.puffinbrowser.com/)
 
-* MITM - ???
-* Selective - ???
-* Privacy Docs - ???
+Browser is on Puffin's servers. A proprietary protocol is used between the handset and those machines. TLS is therefore terminated on those machines and a separate form of encryption is used between them and the handset.
+
+Similar to Opera Mini and UC Mini, Puffin on the handset is more a client than a browser. One big difference is that Puffin only sends diffs of the changes on a page over their persistent connection after user interaction, instead of a fully refreshed snapshot (like both UC Mini and Opera Mini do).
+
+* MITM - Yes.
+* Selective - No.
+* Privacy Docs - http://www.puffinbrowser.com/privacy/privacy_policy.php
 
 ----
 
