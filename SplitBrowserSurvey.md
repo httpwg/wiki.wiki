@@ -46,12 +46,12 @@ Suspected to be a competitor to Opera Mini (i.e., it terminates TLS).
 
 ## Google Chrome (Mobile)
 
-Uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Documentation claims not to MITM TLS.
+Uses [Google Data Compression Proxy](https://developer.chrome.com/multidevice/data-compression). Thorough report of functionality is available in a paper entitled [Flywheel: Google's Data Compression Proxy for the Mobile Web](http://research.google.com/pubs/pub43447.html).
 
-Currently, the user needs to opt in through configuration. Usage statistics are therefore difficult to gather.
+Currently, the user needs to opt in through configuration. Data gathered by ScientiaMobile for the Q4 2014 version of their [MOVR Report](http://www.scientiamobile.com/page/movr-mobile-overview-report) had proxy usage at 7.5% of global mobile Chrome usage. The highest concentration was in South America, where they reported 10.67% of mobile Chrome traffic to be using the proxy.
 
-* MITM - apparently not
-* Selective - ???
+* MITM - No.
+* Selective - A little. Once user enables, it will run for all sites and all networks. But it does have a "proxy bypass" mechanism that may disable the proxy for a given URL if the client detects conditions like: HTTP request loop, unreachable origin, server overload, blacklisted site, missing control header, or generally an unproxyable request. 
 * Privacy Docs - somewhere in https://www.google.com/intl/en/chrome/browser/privacy/ ???
 
 ## [Amazon Silk](http://en.wikipedia.org/wiki/Amazon_Silk)
