@@ -78,7 +78,11 @@ Number 4 mobile browser in China, with a nearly [9% market share](http://gs.stat
 
 ## [Yandex Browser](http://browser.yandex.com/mobile/)
 
-Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turbo.xml)" uses Yandex servers for recompression, etc.
+Split browser; "[Turbo Mode](http://help.yandex.com/mbrowser-android/tablet/turbo.xml)" uses Yandex servers for recompression, etc. It's based on Opera Turbo.
+
+* MITM - No.
+* Selective - Yes. Turbo mode is automatically triggered if the connection speed falls below 128 Kbit/s. It will remain on until the speed exceeds 512 Kbit/s. It can also be enabled and disabled by the user.
+* Privacy Docs - ???
 
 ## [Mozilla Janus](https://wiki.mozilla.org/Mobile/Janus) 
 **No longer under active development.**
