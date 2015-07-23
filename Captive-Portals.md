@@ -28,6 +28,12 @@ Stakeholders in this discussion include:
 * forcing user to maintain an open browser window.  This is a simple way to prevent stealing a user's connection (by an attacker sending a disassociate frame to the victim and duplicating the victim's MAC address).  This has negative side effect for non-split tunnel VPNs, or of course if the user accidentally shuts down their browser.  Note: this same technique was previously also used by EDUROAM, but EDUROAM has since switched to using 802.1x.
 * expiring authorization, where the user needs to interact again with the portal after _NNN_ minutes.
 
+### Reasons for Captive Portals
+There are three high-level reasons for captive portals:
+1. Lawyers (e.g., T&C's)
+2. Credentials (e.g., credit card, room number)
+3. Advertising (e.g., especially wanting a full-fledged web browser with cookies for Facebook 'like', display Flash video)
+
 ### References
 
 * [Mozilla tracking page](https://wiki.mozilla.org/Necko/CaptivePortal) and [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=562917)
