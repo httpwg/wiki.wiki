@@ -30,9 +30,10 @@ Stakeholders in this discussion include:
 
 ### Reasons for Captive Portals
 There are three high-level reasons for captive portals:
+
 1. Lawyers (e.g., T&C's)
-2. Credentials (e.g., credit card, room number)
-3. Advertising (e.g., especially wanting a full-fledged web browser with cookies for Facebook 'like', display Flash video)
+1. Credentials (e.g., credit card, room number)
+1. Advertising (e.g., especially wanting a full-fledged web browser with cookies for Facebook 'like', display Flash video)
 
 ### References
 
