@@ -29,11 +29,12 @@ Stakeholders in this discussion include:
 * expiring authorization, where the user needs to interact again with the portal after _NNN_ minutes.
 
 ### Reasons for Captive Portals
-There are three high-level reasons for captive portals:
+There are four high-level reasons for captive portals:
 
 1. Lawyers (e.g., T&C's)
 1. Credentials (e.g., credit card, room number)
 1. Advertising (e.g., especially wanting a full-fledged web browser with cookies for Facebook 'like', display Flash video)
+1. Assistance (e.g., intercepting HTTP to display "your Internet connection is down" or "your host has malware")
 
 ### References
 
