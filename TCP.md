@@ -12,7 +12,7 @@ Allows data to be sent on handshake. Requires client + server support, and appli
 Implemented in Linux, [experimental in iOS/OSX](https://developer.apple.com/videos/wwdc/2015/?id=719). Chrome has support on Linux platforms (including Android).
 
 
-## Initial Window
+## Initial Congestion Window
 
 [IW10](http://tools.ietf.org/html/rfc6928) is now (fairly) widely deployed. Some have experimented with IW32 + packet pacing.
 
@@ -25,6 +25,7 @@ Apple [deploying in iOS and OSX](https://developer.apple.com/videos/wwdc/2015/?i
 ## Tail Loss Probes
 
 [draft](http://tools.ietf.org/html/draft-dukkipati-tcpm-tcp-loss-probe-01)
+
 
 ## Slow Start after Idle
 
