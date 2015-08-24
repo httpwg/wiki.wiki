@@ -9,7 +9,7 @@
 
 Allows data to be sent on handshake. Requires client + server support, and application knowledge (GET/HEAD/OPTIONS only).
 
-Implemented in Linux, [experimental in iOS/OSX](https://developer.apple.com/videos/wwdc/2015/?id=719).
+Implemented in Linux, [experimental in iOS/OSX](https://developer.apple.com/videos/wwdc/2015/?id=719). Chrome has support on Linux platforms (including Android).
 
 
 ## Initial Window
