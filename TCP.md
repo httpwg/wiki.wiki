@@ -25,3 +25,7 @@ Apple [deploying in iOS and OSX](https://developer.apple.com/videos/wwdc/2015/?i
 ## Tail Loss Probes
 
 [draft](http://tools.ietf.org/html/draft-dukkipati-tcpm-tcp-loss-probe-01)
+
+## Slow Start after Idle
+
+net.ipv4.tcp_slow_start_after_idle = 0
