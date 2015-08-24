@@ -1,0 +1,27 @@
+
+# HTTP and TCP
+
+*This page keeps notes about best current practice for using HTTP/1 and HTTP/2 over TCP.*
+
+## TCP Fast Open
+
+[RFC](https://tools.ietf.org/html/rfc7413)
+
+Allows data to be sent on handshake. Requires client + server support, and application knowledge (GET/HEAD/OPTIONS only).
+
+Implemented in Linux, [experimental in iOS/OSX](https://developer.apple.com/videos/wwdc/2015/?id=719).
+
+
+## Initial Window
+
+[IW10](http://tools.ietf.org/html/rfc6928) is now (fairly) widely deployed. Some have experimented with IW32 + packet pacing.
+
+
+## Explicit Congestion Control
+
+Apple [deploying in iOS and OSX](https://developer.apple.com/videos/wwdc/2015/?id=719).
+
+
+## Tail Loss Probes
+
+[draft](http://tools.ietf.org/html/draft-dukkipati-tcpm-tcp-loss-probe-01)
