@@ -36,20 +36,20 @@ Apple [deploying in iOS and OSX](https://developer.apple.com/videos/wwdc/2015/?i
 
 ## Half-close
 
-     Client or server is free to half-close after a request or response has been completed; or when there is no open stream in HTTP/2.
+Client or server is free to half-close after a request or response has been completed; or when there is no pending stream in HTTP/2.
 
 
 ## Abort
 
-     No client abort for HTTP/1.1 after the request has been completed. Delayed full close is expected following an error response to avoid RST on the client.
+No client abort for HTTP/1.1 after the request body has been sent. Delayed full close is expected following an error response to avoid RST on the client.
 
 
-## Keep-alive (not "connection: keep-alive")
+## Keep-alive
 
-     TCP keep-alive likely disabled. App-level keep-alive is required for long-lived requests to detect failed peers.
+TCP keep-alive likely disabled. App-level keep-alive is required for long-lived requests to detect failed peers.
 
 
 ## Full-duplex read/write
 
-     Allowed. Requests should complete first to follow the RPC semantics.
+Requests are expected to complete first. [Clarification](https://tools.ietf.org/html/draft-zhu-http-fullduplex)
   
