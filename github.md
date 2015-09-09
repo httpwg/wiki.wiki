@@ -12,8 +12,6 @@ Over time, we've noticed that e-mail lists tend to favour some kinds of particip
 
 Because of this, we have been looking for alternative means of participation in the work. This document proposes a way of participating that does not require mailing list subscription, without providing significant disadvantage to those who wish to participate on the list.
 
-The Working Group already uses Github for issue and source management, as well as documentation. This 
-
 ## Using Github for Issue Resolution
 
 When in effect, this work mode allows issues to be discussed and resolved on the applicable Github repository issues list. Substantive discussions there will not be "moved on" to the mailing list.
