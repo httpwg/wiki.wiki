@@ -1,10 +1,12 @@
 This is a list of draft specifications that the HTTP WG might consider adopting. Or not. Some entries attempt to identify the obvious stakeholders involved.
 
-Call for adoption issued:
+### Call for adoption issued
+
 * [HTTP Client Hints](http://tools.ietf.org/html/draft-grigorik-http-client-hints) - browsers, servers, authors
 * [The Key HTTP Response Header Field](http://tools.ietf.org/html/draft-fielding-http-key) - caches, content authors
 
-Considering Call for Adoption:
+### Considering Call for Adoption
+
 * [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption) - apps / frameworks
 * [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status) - browsers, other clients, servers
@@ -13,7 +15,8 @@ Considering Call for Adoption:
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame) - H2 implementers
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
 
-On hold:
+### On hold
+
 * [HTTP Signatures](http://tools.ietf.org/html/draft-cavage-http-signatures) - apps / frameworks
 * [Origin Cookies](http://tools.ietf.org/html/draft-west-origin-cookies) - browsers, content authors
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
