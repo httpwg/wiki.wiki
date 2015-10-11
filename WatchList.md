@@ -10,7 +10,8 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption) - apps / frameworks
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame) - H2 implementers
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
-* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes-00)
+* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
+* [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
 
 ### On hold
 
