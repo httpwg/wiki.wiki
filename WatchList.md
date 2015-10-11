@@ -8,15 +8,16 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 ### Considering Call for Adoption
 
 * [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption) - apps / frameworks
+* [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame) - H2 implementers
+* [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
+* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes-00)
+
+### On hold
+
 * [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status) - browsers, other clients, servers
 * [HTTP/2 Encoded Data](http://tools.ietf.org/html/draft-kerwin-http2-encoded-data) (gzip T-E)
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
-* [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame) - H2 implementers
-* [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
-
-### On hold
-
 * [HTTP Signatures](http://tools.ietf.org/html/draft-cavage-http-signatures) - apps / frameworks
 * [Origin Cookies](http://tools.ietf.org/html/draft-west-origin-cookies) - browsers, content authors
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
