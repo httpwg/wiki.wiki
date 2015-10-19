@@ -33,10 +33,12 @@ A request that appears on a connection prior to the client certificate is (at le
 
 What is potentially problematic with mid-session authentication is the effect that this has on application logic when principals change.  Applications could end up in a confused state if various security properties of the connection shift over time.
 
+A TLS stack can mitigate the security risks arising from ambiguity by suppressing any indications that state has changed before confirming that the changes are valid; however some stacks could be unable to do so completely, especially where they interact with an application to retrieve things like keying material.
+
 
 # Proposals
 
 * [SPDY Credentials Frame](http://www.chromium.org/spdy/spdy-protocol/spdy-protocol-draft3#TOC-2.6.9-CREDENTIAL)
 * [CANT](https://tools.ietf.org/html/draft-thomson-httpbis-cant)
 * [Renegotiation Support](https://tools.ietf.org/html/draft-bishop-support-reneg)
-* [Options for TLS 1.3](http://lists.w3.org/Archives/Public/ietf-http-wg/2015JulSep/0398.html)
+* [HTTP/2 Client Certs for TLS 1.2 and 1.3](https://tools.ietf.org/html/draft-thomson-http2-client-certs)
