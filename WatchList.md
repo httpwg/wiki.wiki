@@ -11,10 +11,10 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
 * [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
 * [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
+* [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
 
 ### On hold
 
-* [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status) - browsers, other clients, servers
 * [HTTP/2 Encoded Data](http://tools.ietf.org/html/draft-kerwin-http2-encoded-data) (gzip T-E)
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
