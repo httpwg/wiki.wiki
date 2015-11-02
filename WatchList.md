@@ -12,6 +12,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
 * [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
 * [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
+* [Accept Push Policy](https://tools.ietf.org/html/draft-ruellan-http-accept-push-policy-00)
 
 ### On hold
 
