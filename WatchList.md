@@ -11,7 +11,8 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies), browsers, content authors
 * [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
 * [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
-* [A JSON Encoding for HTTP Header Field Values](http://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
+* [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
+* [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 
 ### On hold
 
