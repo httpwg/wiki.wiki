@@ -2,6 +2,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
+*None at the moment*
 
 ### Considering Call for Adoption
 
@@ -12,6 +13,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv) - HTTP header field authors, consumers
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
+* [Reactive Certificate-Based Client Authentication in HTTP/2](https://tools.ietf.org/html/draft-thomson-http2-client-certs)
 
 ### On hold
 
