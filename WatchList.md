@@ -2,7 +2,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
-* [HTTP Client Hints](http://tools.ietf.org/html/draft-grigorik-http-client-hints) - browsers, servers, authors
 
 ### Considering Call for Adoption
 
