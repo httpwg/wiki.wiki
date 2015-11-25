@@ -2,11 +2,10 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
-*None at the moment*
+* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption)
 
 ### Considering Call for Adoption
 
-* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption)
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame)
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies)
 * [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
