@@ -2,7 +2,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
-* [Encrypted Content-Encoding for HTTP](http://tools.ietf.org/html/draft-thomson-http-encryption)
+_none at the moment_
 
 ### Considering Call for Adoption
 
