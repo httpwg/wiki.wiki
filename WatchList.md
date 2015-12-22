@@ -2,14 +2,13 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
-_none at the moment_
+* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
+* [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
 
 ### Considering Call for Adoption
 
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame)
 * [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies)
-* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
-* [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Reactive Certificate-Based Client Authentication in HTTP/2](https://tools.ietf.org/html/draft-thomson-http2-client-certs)
