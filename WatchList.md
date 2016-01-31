@@ -12,6 +12,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Reactive Certificate-Based Client Authentication in HTTP/2](https://tools.ietf.org/html/draft-thomson-http2-client-certs)
+* [Cache Digests for HTTP/2](https://datatracker.ietf.org/doc/draft-kazuho-h2-cache-digest/)
 
 ### On hold
 
