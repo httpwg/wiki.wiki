@@ -2,13 +2,11 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for adoption issued
 
-* [Cookie Prefixes](http://tools.ietf.org/html/draft-west-cookie-prefixes)
-* [Leave Secure Cookies Alone](https://tools.ietf.org/html/draft-west-leave-secure-cookies-alone)
+ _none at the moment_
 
 ### Considering Call for Adoption
 
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame)
-* [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Reactive Certificate-Based Client Authentication in HTTP/2](https://tools.ietf.org/html/draft-thomson-http2-client-certs)
@@ -16,6 +14,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### On hold
 
+* [First-Party Cookies](http://tools.ietf.org/html/draft-west-first-party-cookies)
 * [Accept Push Policy](https://tools.ietf.org/html/draft-ruellan-http-accept-push-policy-00)
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status)
 * [HTTP/2 Encoded Data](http://tools.ietf.org/html/draft-kerwin-http2-encoded-data) (gzip T-E)
