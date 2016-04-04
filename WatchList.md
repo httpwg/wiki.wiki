@@ -14,6 +14,8 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Decomposing the Hypertext Transfer Protocol](https://tools.ietf.org/html/draft-bishop-httpbis-decomposing-http)
 * [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
+* [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
+* [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
 
 ### On hold
 
