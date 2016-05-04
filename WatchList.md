@@ -5,6 +5,8 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
 * [ORIGIN Frame](https://tools.ietf.org/html/draft-nottingham-httpbis-origin-frame)
+* [First-Party Cookies](https://tools.ietf.org/html/draft-west-first-party-cookies)
+
 
 ### Considering Call for Adoption
 
@@ -16,7 +18,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
 * [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
 * [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
-* [First-Party Cookies](https://tools.ietf.org/html/draft-west-first-party-cookies)
 * [HTTP bytes-live Range Unit for Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-bytes-live-range-unit)
 
 
