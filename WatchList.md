@@ -4,7 +4,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
-* [First-Party Cookies](https://tools.ietf.org/html/draft-west-first-party-cookies)
 
 
 ### Considering Call for Adoption
