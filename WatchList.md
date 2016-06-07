@@ -4,14 +4,14 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
+* [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
+* [Expiring Aggressively Those HTTP Cookies](https://tools.ietf.org/html/draft-thomson-http-omnomnom)
 
 
 ### Considering Call for Adoption
 
 * [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
 * [Cache Digests for HTTP/2](https://datatracker.ietf.org/doc/draft-kazuho-h2-cache-digest/)
-* [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
-* [Expiring Aggressively Those HTTP Cookies](https://tools.ietf.org/html/draft-thomson-http-omnomnom)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
 * [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
 * [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
