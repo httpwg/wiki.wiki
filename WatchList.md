@@ -16,6 +16,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
 * [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
 * [HTTP bytes-live Range Unit for Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-bytes-live-range-unit)
+* [HTTP/2 Extended SETTINGS](https://tools.ietf.org/html/draft-bishop-httpbis-extended-settings)
 
 
 ### Holding For HTTP/1 Update
