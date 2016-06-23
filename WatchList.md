@@ -1,6 +1,6 @@
 This is a list of draft specifications that the HTTP WG might consider adopting. Or not. 
 
-### Call for adoption issued
+### Call for Adoption Issued
 
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
