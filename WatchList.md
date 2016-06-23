@@ -3,7 +3,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 ### Call for adoption issued
 
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
-* [A JSON Encoding for HTTP Header Field Values](https://tools.ietf.org/html/draft-reschke-http-jfv)
 * [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
 * [Expiring Aggressively Those HTTP Cookies](https://tools.ietf.org/html/draft-thomson-http-omnomnom)
 * [Cache Digests for HTTP/2](https://datatracker.ietf.org/doc/draft-kazuho-h2-cache-digest/)
