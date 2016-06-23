@@ -26,7 +26,7 @@ _See the [HTTP/1 issue tracking repo](https://github.com/httpwg/http11bis)_
 
 _None, currently_
 
-### Other specs on hold
+### Other Specs of Interest
 
 * [Decomposing the Hypertext Transfer Protocol](https://tools.ietf.org/html/draft-bishop-httpbis-decomposing-http)
 * [Accept Push Policy](https://tools.ietf.org/html/draft-ruellan-http-accept-push-policy-00)
