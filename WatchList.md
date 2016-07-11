@@ -27,6 +27,7 @@ _None, currently_
 
 ### Other Specs of Interest
 
+* [HTTP/2 for the Internet of Things](https://tools.ietf.org/html/draft-montenegro-httpbis-h2ot)
 * [Decomposing the Hypertext Transfer Protocol](https://tools.ietf.org/html/draft-bishop-httpbis-decomposing-http)
 * [Accept Push Policy](https://tools.ietf.org/html/draft-ruellan-http-accept-push-policy-00)
 * [The 2NN Patch HTTP Status Code](http://tools.ietf.org/html/draft-nottingham-http-patch-status)
