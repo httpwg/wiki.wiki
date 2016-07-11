@@ -5,7 +5,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
 * [Expiring Aggressively Those HTTP Cookies](https://tools.ietf.org/html/draft-thomson-http-omnomnom)
-* [Cache Digests for HTTP/2](https://datatracker.ietf.org/doc/draft-kazuho-h2-cache-digest/)
 
 
 ### Considering Call for Adoption
