@@ -4,4 +4,4 @@ There are a number of flags possible:
 
 - CLEAR indicates that all state for that frame type (regardless of any subclassifications, etc.) must be discarded before processing the contents of the frame it occurs upon.
 - REMOVE indicates that the member(s) carried in the payload must be removed from the set, if present; if not present, it/they have no effect.
-- COMPETE indicates that the frame that carries it represents the complete, current state of the set at the time of sending, to help receiving implementations understand whether more frames are outstanding.
+- COMPLETE indicates that the frame that carries it represents the complete, current state of the set at the time of sending, to help receiving implementations understand whether more frames are outstanding.
