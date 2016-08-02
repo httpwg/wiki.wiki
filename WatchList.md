@@ -10,9 +10,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Considering Call for Adoption
 
-* [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
-* [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
-* [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
 * [HTTP bytes-live Range Unit for Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-bytes-live-range-unit)
 * [HTTP/2 Extended SETTINGS](https://tools.ietf.org/html/draft-bishop-httpbis-extended-settings)
 
@@ -27,6 +24,9 @@ _None, currently_
 
 ### Other Specs of Interest
 
+* [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
+* [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
+* [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
 * [HTTP/2 for the Internet of Things](https://tools.ietf.org/html/draft-montenegro-httpbis-h2ot)
 * [Decomposing the Hypertext Transfer Protocol](https://tools.ietf.org/html/draft-bishop-httpbis-decomposing-http)
 * [Accept Push Policy](https://tools.ietf.org/html/draft-ruellan-http-accept-push-policy-00)
