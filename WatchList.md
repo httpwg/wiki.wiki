@@ -3,8 +3,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 ### Call for Adoption Issued
 
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
-* [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
-* [Expiring Aggressively Those HTTP Cookies](https://tools.ietf.org/html/draft-thomson-http-omnomnom)
 * [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
 
 
@@ -35,4 +33,5 @@ _None, currently_
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
 * [HTTP Signatures](http://tools.ietf.org/html/draft-cavage-http-signatures)
 * [Origin Cookies](http://tools.ietf.org/html/draft-west-origin-cookies)
+* [Cookie Priorities](https://tools.ietf.org/html/draft-west-cookie-priority)
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
