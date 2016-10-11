@@ -2,7 +2,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-* [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
 
 
@@ -21,6 +20,7 @@ _None, currently_
 
 ### Other Specs of Interest
 
+* [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [HTTP/2 Extended SETTINGS](https://tools.ietf.org/html/draft-bishop-httpbis-extended-settings)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
 * [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
