@@ -2,13 +2,11 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-* [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
-
+_None, currently_
 
 ### Considering Call for Adoption
 
-* [HTTP bytes-live Range Unit for Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-bytes-live-range-unit)
-
+_None, currently_
 
 ### Holding For HTTP/1 Update
 
@@ -20,6 +18,8 @@ _None, currently_
 
 ### Other Specs of Interest
 
+* [HTTP bytes-live Range Unit for Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-bytes-live-range-unit)
+* [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
 * [TCP Tuning for HTTP](https://tools.ietf.org/html/draft-stenberg-httpbis-tcp)
 * [HTTP/2 Extended SETTINGS](https://tools.ietf.org/html/draft-bishop-httpbis-extended-settings)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
