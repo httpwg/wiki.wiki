@@ -6,7 +6,11 @@ _None, currently_
 
 ### Considering Call for Adoption
 
-_None, currently_
+* [Expect-CT](https://tools.ietf.org/html/draft-stark-expect-ct)
+* [Cache-Control: immutable](https://tools.ietf.org/html/draft-mcmanus-immutable)
+* [Early Hints](https://tools.ietf.org/html/draft-kazuho-early-hints-status-code)
+* [Random Access and Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-rand-access-live)
+
 
 ### Holding For HTTP/1 Update
 
