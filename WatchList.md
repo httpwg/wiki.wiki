@@ -2,13 +2,12 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-_None, currently_
+* [Early Hints](https://tools.ietf.org/html/draft-kazuho-early-hints-status-code)
+* [Expect-CT](https://tools.ietf.org/html/draft-stark-expect-ct)
+* [Cache-Control: immutable](https://tools.ietf.org/html/draft-mcmanus-immutable)
 
 ### Considering Call for Adoption
 
-* [Expect-CT](https://tools.ietf.org/html/draft-stark-expect-ct)
-* [Cache-Control: immutable](https://tools.ietf.org/html/draft-mcmanus-immutable)
-* [Early Hints](https://tools.ietf.org/html/draft-kazuho-early-hints-status-code)
 * [Random Access and Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-rand-access-live)
 
 
