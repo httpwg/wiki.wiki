@@ -3,7 +3,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 ### Call for Adoption Issued
 
 * [Early Hints](https://tools.ietf.org/html/draft-kazuho-early-hints-status-code)
-* [Expect-CT](https://tools.ietf.org/html/draft-stark-expect-ct)
 * [Random Access and Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-rand-access-live)
 
 ### Considering Call for Adoption
