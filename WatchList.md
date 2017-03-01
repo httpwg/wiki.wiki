@@ -2,7 +2,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-* [Random Access and Live Content](https://tools.ietf.org/html/draft-pratt-httpbis-rand-access-live)
+_None at this time._
 
 ### Considering Call for Adoption
 
