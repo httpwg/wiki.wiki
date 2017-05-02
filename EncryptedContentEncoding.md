@@ -1,6 +1,7 @@
 Implementations of [Encrypted Content-Encoding](http://httpwg.org/http-extensions/draft-ietf-httpbis-encryption-encoding.html):
 * [node.js library](https://github.com/martinthomson/encrypted-content-encoding)
 * [python library](https://github.com/martinthomson/encrypted-content-encoding)
+* [.Net Library](https://github.com/tpeczek/Lib.Net.Http.EncryptedContentEncoding)
 * [firefox](https://firefox.com/)
 * [chrome](https://google.com/chrome/)
 
