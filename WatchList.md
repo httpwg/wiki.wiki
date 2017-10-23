@@ -2,12 +2,11 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-* Replay
+* BCP56bis
 
 ### Considering Call for Adoption
 
 * HTTPtre
-* BCP56bis
 * [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
 
 ### Holding For HTTP/1 Update
