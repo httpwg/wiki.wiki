@@ -8,6 +8,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 * HTTPtre
 * [Secondary Certificate Authentication in HTTP/2](https://tools.ietf.org/html/draft-bishop-httpbis-http2-additional-certs)
+* [Bootstrapping WebSockets with HTTP/2](https://tools.ietf.org/html/draft-mcmanus-httpbis-h2-websockets)
 
 ### Holding For HTTP/1 Update
 
