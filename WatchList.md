@@ -2,11 +2,12 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-* [Bootstrapping WebSockets with HTTP/2](https://tools.ietf.org/html/draft-mcmanus-httpbis-h2-websockets)
+_None, currently_
 
 ### Considering Call for Adoption
 
 * HTTPter
+* [Variants](https://mnot.github.io/I-D/variants/)
 
 ### Holding For HTTP/1 Update
 
