@@ -6,17 +6,6 @@ _None, currently_
 
 ### Considering Call for Adoption
 
-* HTTPter
-* [Variants](https://mnot.github.io/I-D/variants/)
-
-### Holding For HTTP/1 Update
-
-_See the [HTTP/1 issue tracking repo](https://github.com/httpwg/http11bis)_
-
-* [Decomposing the Hypertext Transfer Protocol](https://tools.ietf.org/html/draft-bishop-httpbis-decomposing-http)
-
-### Holding For HTTP/2 Update
-
 _None, currently_
 
 ### Other Specs of Interest
