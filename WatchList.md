@@ -6,14 +6,16 @@ _None, currently_
 
 ### Considering Call for Adoption
 
+* [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
+* [HTTP Alternative Services via DNS](https://datatracker.ietf.org/doc/draft-schwartz-httpbis-dns-alt-svc/)
+
 _None, currently_
 
 ### Other Specs of Interest
 
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
-* [Secure Content Delegation using HTTP](https://tools.ietf.org/html/draft-thomson-http-scd/)
-* [Caching Secure HTTP Content using Blind Caches](https://datatracker.ietf.org/doc/draft-thomson-http-bc/)
 * [HTTP/2 for the Internet of Things](https://tools.ietf.org/html/draft-montenegro-httpbis-h2ot)
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
 * [HTTP Signatures](http://tools.ietf.org/html/draft-cavage-http-signatures)
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
+* [Signed HTTP Exchanges](https://datatracker.ietf.org/doc/draft-yasskin-http-origin-signed-responses/)
