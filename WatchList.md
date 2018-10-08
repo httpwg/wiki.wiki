@@ -9,10 +9,10 @@ _None, currently_
 * [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
 * [HTTP Alternative Services via DNS](https://datatracker.ietf.org/doc/draft-schwartz-httpbis-dns-alt-svc/)
 
-_None, currently_
-
 ### Other Specs of Interest
 
+* [HTTP-initiated Network Tunnelling](https://datatracker.ietf.org/doc/draft-pardue-httpbis-http-network-tunnelling/)
+* [HELIUM](http://tools.ietf.org/html/draft-schwartz-httpbis-helium)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
 * [HTTP/2 for the Internet of Things](https://tools.ietf.org/html/draft-montenegro-httpbis-h2ot)
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
