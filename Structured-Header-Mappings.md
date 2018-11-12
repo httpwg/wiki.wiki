@@ -1,4 +1,4 @@
-This is a mapping of existing common (not all) [HTTP headers](https://www.iana.org/assignments/message-headers/message-headers.xhtml) into the closest [Structured Header](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html), along with notes about potential issues, mismatches, etc.
+This is a mapping of existing common (not all) [HTTP headers](https://www.iana.org/assignments/message-headers/message-headers.xhtml) into the closest [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html), along with notes about potential issues, mismatches, etc.
 
 Just because a header value fits into a structured header type syntactically, doesn't mean SH can be used for it; for example, error handling is probably different between SH and existing implementations.
 
