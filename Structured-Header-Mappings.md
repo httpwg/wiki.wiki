@@ -32,6 +32,8 @@ Just because a header value fits into a structured header type syntactically, do
 
 ## Identifiers
 
+_See [this issue](https://github.com/httpwg/http-extensions/issues/702)_
+
 * Alt-Used: identifier - uses :
 * Host - hostname
 * Content-Encoding - token
@@ -42,13 +44,17 @@ Just because a header value fits into a structured header type syntactically, do
 * X-Content-Type-Options
 * Access-Control-Allow-Origin - uses :
 
-## URLs 
+## URLs
+
+_Serialise as string_
 
 * Content-Location
 * Location
 * Referer
 
 ## Dates
+
+_Serialise as integer? See [this issue](https://github.com/httpwg/http-extensions/issues/685)_
 
 * Date
 * Expires
@@ -88,4 +94,3 @@ Just because a header value fits into a structured header type syntactically, do
 * Via: NO (product/comment)
 * Server: NO (product/comment)
 * User-Agent: NO (product/comment)
-
