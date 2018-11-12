@@ -26,8 +26,6 @@ Just because a header value fits into a structured header type syntactically, do
 
 * Age
 * Content-Length
-* Early-Data - integer or boolean
-* Retry-After - integer / Date
 * Access-Control-Max-Age
 
 ## Identifiers
@@ -44,6 +42,25 @@ _See [this issue](https://github.com/httpwg/http-extensions/issues/702)_
 * X-Content-Type-Options
 * Access-Control-Allow-Origin - uses :
 
+## Lists of identifiers
+
+* Accept-Patch
+* Accept-Ranges
+* Allow
+* ALPN - percent-encoded
+* Content-Language
+* Transfer-Encoding
+* Vary
+* Trailer
+* Access-Control-Allow-Headers
+* Access-Control-Allow-Methods
+* Access-Control-Request-Headers
+
+
+## Don't work with SH as-is
+
+_A viable strategy might be to define a H2 SETTING (etc) that creates a mapping between new headers and "old" ones; e.g., `Cookie` -> `SH-Cookie`._
+
 ## URLs
 
 _Serialise as string_
@@ -52,7 +69,7 @@ _Serialise as string_
 * Location
 * Referer
 
-## Dates
+### Dates
 
 _Serialise as integer? See [this issue](https://github.com/httpwg/http-extensions/issues/685)_
 
@@ -62,22 +79,10 @@ _Serialise as integer? See [this issue](https://github.com/httpwg/http-extension
 * If-Unmodified-Since
 * Last-Modified
 
-## Lists of identifiers
+### Other
 
-* Accept-Patch
-* Accept-Ranges
-* Allow
-* ALPN: - percent-encoded
-* Content-Language
-* Transfer-Encoding
-* Vary
-* Trailer
-* Access-Control-Allow-Headers
-* Access-Control-Allow-Methods
-* Access-Control-Request-Headers
-
-## Don't work with SH as-is
-
+* Early-Data - integer or boolean
+* Retry-After - integer / Date
 * Cookie: NO (semicolon-separated)
 * Set-Cookie: NO (semicolon-separated)
 * Strict-Transport-Security: NO (semicolon-separated)
