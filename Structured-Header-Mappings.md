@@ -1,0 +1,92 @@
+This is a mapping of existing common (not all) [HTTP headers](https://www.iana.org/assignments/message-headers/message-headers.xhtml) into the closest [Structured Header](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html), along with notes about potential issues, mismatches, etc.
+
+Just because a header value fits into a structured header type syntactically, doesn't mean SH can be used for it; for example, error handling is probably different between SH and existing implementations.
+
+## Parameterised Lists
+
+Accept
+Accept-Encoding
+Accept-Language
+Alt-Svc
+Content-Type - single value; parameterised item?
+Forwarded
+TE
+
+
+## Dicts
+
+Cache-Control
+Pragma
+Surrogate-Control
+Prefer
+Preference-Applied
+Digest - dict of identifiers, digest values
+
+## Integers 
+
+Age
+Content-Length
+Early-Data - integer or boolean
+Retry-After - integer / Date
+Access-Control-Max-Age
+
+## Identifiers
+
+Alt-Used: identifier - uses :
+Host - hostname
+Content-Encoding - token
+Expect - token
+Origin - hostname
+Access-Control-Allow-Credentials
+Access-Control-Request-Method - method
+X-Content-Type-Options
+Access-Control-Allow-Origin - uses :
+
+## URLs 
+
+Content-Location
+Location
+Referer
+
+## Dates
+
+Date
+Expires
+If-Modified-Since
+If-Unmodified-Since
+Last-Modified
+
+## Lists of identifiers
+
+Accept-Patch
+Accept-Ranges
+Allow
+ALPN: - percent-encoded
+Content-Language
+Transfer-Encoding
+Vary
+Trailer
+Access-Control-Allow-Headers
+Access-Control-Allow-Methods
+Access-Control-Request-Headers
+
+## Don't work with SH as-is
+
+Cookie: NO (semicolon-separated)
+Set-Cookie: NO (semicolon-separated)
+Strict-Transport-Security: NO (semicolon-separated)
+Authorization: NO
+WWW-Authenticate: NO
+Content-Disposition: NO (i18n)
+Content-Range: NO (range structure)
+Range: NO (range structure)
+ETag: NO (weak flag)
+If-None-Match: NO (weak flag)
+If-Match: NO (alternate forms, weak flag)
+If-Range: NO (alternate forms)
+Link: NO (link structure)
+Via: NO (product/comment)
+Server: NO (product/comment)
+User-Agent: NO (product/comment)
+
+
