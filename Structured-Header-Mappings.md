@@ -61,7 +61,7 @@ _See [this issue](https://github.com/httpwg/http-extensions/issues/702)_
 
 _A viable strategy might be to define a H2 SETTING (etc) that creates a mapping between new headers and "old" ones; e.g., `Cookie` -> `SH-Cookie`._
 
-## URLs
+### URLs
 
 _Serialise as string_
 
