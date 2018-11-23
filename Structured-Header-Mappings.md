@@ -32,29 +32,29 @@ Just because a header value fits into a structured header type syntactically, do
 
 _See [this issue](https://github.com/httpwg/http-extensions/issues/702)_
 
-* Alt-Used: identifier - uses :
+* Alt-Used: identifier - `uses :`
 * Host - hostname
 * Content-Encoding - token
 * Expect - token
 * Origin - hostname
 * Access-Control-Allow-Credentials
-* Access-Control-Request-Method - method
+* Access-Control-Request-Method - `method`
 * X-Content-Type-Options
-* Access-Control-Allow-Origin - uses :
+* Access-Control-Allow-Origin - `uses :`
 
 ## Lists of identifiers
 
 * Accept-Patch
 * Accept-Ranges
 * Allow
-* ALPN - percent-encoded
+* ALPN - `percent-encoded`
 * Content-Language
 * Transfer-Encoding
 * Vary
 * Trailer
-* Access-Control-Allow-Headers
-* Access-Control-Allow-Methods
-* Access-Control-Request-Headers
+* Access-Control-Allow-Headers - `field-name`
+* Access-Control-Allow-Methods - `method`
+* Access-Control-Request-Headers - `field-name`
 
 
 ## Don't work with SH as-is
