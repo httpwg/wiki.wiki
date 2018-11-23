@@ -2,8 +2,11 @@
 
 ## Implementations
 
+*Note also the [test suite](https://github.com/httpwg/structured-header-tests)*
+
 * [Chrome](https://cs.chromium.org/chromium/src/content/browser/web_package/signed_exchange_signature_header_field.cc?l=33) has a partial implementation as part of its Web Packaging work
 * [structured-header](https://evertpot.com/structured-header-parser/) - JavaScript
+* [shhh](https://github.com/mnot/shhh) - Python
 
 ## Adopting Headers
 
