@@ -8,3 +8,4 @@ This page lists testing resources for HTTP implementations, to help find conform
 * [REDbot](https://redbot.org) - HTTP resource linter; Open Source
 * [VTest](https://github.com/vtest/VTest) - Intermediary tests; Open Source
 * [Content-Disposition Tests](http://test.greenbytes.de/tech/tc2231/) - Browser tests for `Content-Disposition` handling; Open Source
+* [Structured Header Tests](https://github.com/httpwg/structured-header-tests) - parsing and serialisation tests; Open Source
