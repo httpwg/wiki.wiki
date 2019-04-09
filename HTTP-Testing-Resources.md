@@ -9,4 +9,4 @@ This page lists testing resources for HTTP implementations, to help find conform
 * [VTest](https://github.com/vtest/VTest) - Intermediary tests; Open Source
 * [Content-Disposition Tests](http://test.greenbytes.de/tech/tc2231/) - Browser tests for `Content-Disposition` handling; Open Source
 * [Structured Header Tests](https://github.com/httpwg/structured-header-tests) - parsing and serialisation tests; Open Source
-* [webserver-tester](https://github.com/ibnesayeed/webserver-tester) - A request template and test suites-based WebServer Tester with CLI and Web UI; Open Source
+* [WebServer Tester](https://github.com/ibnesayeed/webserver-tester) - A request template and test suites-based WebServer Tester with CLI and Web UI; Open Source
