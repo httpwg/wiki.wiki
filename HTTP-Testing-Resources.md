@@ -10,3 +10,4 @@ This page lists testing resources for HTTP implementations, to help find conform
 * [Content-Disposition Tests](http://test.greenbytes.de/tech/tc2231/) - Browser tests for `Content-Disposition` handling; Open Source
 * [Structured Header Tests](https://github.com/httpwg/structured-header-tests) - parsing and serialisation tests; Open Source
 * [WebServer Tester](https://github.com/ibnesayeed/webserver-tester) - Server tests with CLI and Web UI; Open Source
+* [Daft](https://github.com/measurement-factory/daft) - Framework for testing; Open Source
