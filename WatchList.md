@@ -2,12 +2,16 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Call for Adoption Issued
 
-_None, currently_
+* [Using TLS 1.3 with HTTP/2](https://tools.ietf.org/html/draft-davidben-http2-tls13)
+* [Proxy-Status](https://tools.ietf.org/html/draft-nottingham-proxy-status)
 
 ### Considering Call for Adoption
 
 * [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
 * [HTTP Alternative Services via DNS](https://datatracker.ietf.org/doc/draft-schwartz-httpbis-dns-alt-svc/)
+* [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
+* [Best Practices for TLS Downgrade](https://tools.ietf.org/html/draft-richsalz-httpbis-https-downgrade)
+* [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-kinnear-httpbis-http2-transport)
 
 ### Other Specs of Interest
 
