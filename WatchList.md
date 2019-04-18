@@ -7,7 +7,6 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Considering Call for Adoption
 
-* [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
 * [HTTP Alternative Services via DNS](https://datatracker.ietf.org/doc/draft-schwartz-httpbis-dns-alt-svc/)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
 * [Best Practices for TLS Downgrade](https://tools.ietf.org/html/draft-richsalz-httpbis-https-downgrade)
@@ -15,6 +14,7 @@ This is a list of draft specifications that the HTTP WG might consider adopting.
 
 ### Other Specs of Interest
 
+* [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
 * [HTTP-initiated Network Tunnelling](https://datatracker.ietf.org/doc/draft-pardue-httpbis-http-network-tunnelling/)
 * [HELIUM](http://tools.ietf.org/html/draft-schwartz-httpbis-helium)
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
