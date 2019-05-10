@@ -1,5 +1,7 @@
 This is a list of draft specifications that the HTTP WG might consider adopting. Or not. 
 
+If you'd like to make a proposal for an extension or change to HTTP, it's best to bring it up on the [mailing list](https://lists.w3.org/Archives/Public/ietf-http-wg/). If there's interest, the next step would be writing an [Internet-Draft](https://www.ietf.org/standards/ids/).
+
 ### Call for Adoption Issued
 
 * [Using TLS 1.3 with HTTP/2](https://tools.ietf.org/html/draft-davidben-http2-tls13)
