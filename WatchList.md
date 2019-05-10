@@ -5,7 +5,6 @@ If you'd like to make a proposal for an extension or change to HTTP, it's best t
 ### Call for Adoption Issued
 
 * [Using TLS 1.3 with HTTP/2](https://tools.ietf.org/html/draft-davidben-http2-tls13)
-* [Proxy-Status](https://tools.ietf.org/html/draft-nottingham-proxy-status)
 
 ### Considering Call for Adoption
 
