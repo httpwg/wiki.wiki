@@ -4,13 +4,11 @@ If you'd like to make a proposal for an extension or change to HTTP, it's best t
 
 ### Call for Adoption Issued
 
-* [Using TLS 1.3 with HTTP/2](https://tools.ietf.org/html/draft-davidben-http2-tls13)
+_None currently_
 
 ### Considering Call for Adoption
 
-* [HTTP Alternative Services via DNS](https://datatracker.ietf.org/doc/draft-schwartz-httpbis-dns-alt-svc/)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
-* [Best Practices for TLS Downgrade](https://tools.ietf.org/html/draft-richsalz-httpbis-https-downgrade)
 * [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-kinnear-httpbis-http2-transport)
 
 ### Other Specs of Interest
