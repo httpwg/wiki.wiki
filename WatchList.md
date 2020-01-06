@@ -8,11 +8,14 @@ _None currently_
 
 ### Considering Call for Adoption
 
+* [Signing HTTP Messages](https://datatracker.ietf.org/doc/draft-richanna-http-message-signatures/)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
 * [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-kinnear-httpbis-http2-transport)
 
 ### Other Specs of Interest
 
+* [Rate Limiting Headers](https://tools.ietf.org/html/draft-polli-ratelimit-headers)
+* [Braid-HTTP](https://datatracker.ietf.org/doc/html/draft-toomim-httpbis-braid-http)
 * [The SNI Alt-Svc Parameter](https://datatracker.ietf.org/doc/draft-bishop-httpbis-sni-altsvc/)
 * [HTTP-initiated Network Tunnelling](https://datatracker.ietf.org/doc/draft-pardue-httpbis-http-network-tunnelling/)
 * [HELIUM](http://tools.ietf.org/html/draft-schwartz-httpbis-helium)
