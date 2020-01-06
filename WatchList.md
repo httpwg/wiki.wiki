@@ -22,6 +22,5 @@ _None currently_
 * [Merkle Integrity Content Encoding](https://datatracker.ietf.org/doc/draft-thomson-http-mice/)
 * [HTTP/2 for the Internet of Things](https://tools.ietf.org/html/draft-montenegro-httpbis-h2ot)
 * ['Out-of-Band' Content Coding for HTTP](https://tools.ietf.org/html/draft-reschke-http-oob-encoding)
-* [HTTP Signatures](http://tools.ietf.org/html/draft-cavage-http-signatures)
 * [HTTP Search Method](http://tools.ietf.org/html/draft-snell-search-method)
 * [Signed HTTP Exchanges](https://datatracker.ietf.org/doc/draft-yasskin-http-origin-signed-responses/)
