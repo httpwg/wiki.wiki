@@ -9,8 +9,8 @@ _None currently_
 ### Considering Call for Adoption
 
 * [Signing HTTP Messages](https://datatracker.ietf.org/doc/draft-richanna-http-message-signatures/)
-* [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
-* [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-handte-httpbis-dict-sec)
+* [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-handte-httpbis-dict-sec-00)
+* [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://datatracker.ietf.org/doc/draft-kinnear-httpbis-http2-transport/)
 
 ### Other Specs of Interest
 
