@@ -10,7 +10,7 @@ _None currently_
 
 * [Signing HTTP Messages](https://datatracker.ietf.org/doc/draft-richanna-http-message-signatures/)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-kucherawy-httpbis-dict-sec/)
-* [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-kinnear-httpbis-http2-transport)
+* [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://tools.ietf.org/html/draft-handte-httpbis-dict-sec)
 
 ### Other Specs of Interest
 
