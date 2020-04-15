@@ -11,6 +11,7 @@ _None currently_
 
 * [User Defined Resource Error HTTP Status Code](https://tools.ietf.org/html/draft-divilly-user-defined-resource-error)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-handte-httpbis-dict-sec-00)
+* [Advisory Content-Length for HTTP](https://tools.ietf.org/html/draft-nottingham-bikeshed-length)
 * [Client Cert header](https://tools.ietf.org/html/draft-bdc-something-something-certificate)
 * [SASL in HTTP](https://tools.ietf.org/html/draft-vanrein-httpauth-sasl)
 
