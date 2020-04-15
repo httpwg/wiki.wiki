@@ -11,6 +11,9 @@ _None currently_
 
 * [User Defined Resource Error HTTP Status Code](https://tools.ietf.org/html/draft-divilly-user-defined-resource-error)
 * [Security Considerations regarding Compression Dictionaries](https://tools.ietf.org/html/draft-handte-httpbis-dict-sec-00)
+* [Client Cert header](https://tools.ietf.org/html/draft-bdc-something-something-certificate)
+* [SASL in HTTP](https://tools.ietf.org/html/draft-vanrein-httpauth-sasl)
+
 * [Using HTTP/2 as a Transport for Arbitrary Bytestreams](https://datatracker.ietf.org/doc/draft-kinnear-httpbis-http2-transport/)
 * [Rate Limiting Headers](https://tools.ietf.org/html/draft-polli-ratelimit-headers)
 * [Braid-HTTP](https://datatracker.ietf.org/doc/html/draft-toomim-httpbis-braid-http)
