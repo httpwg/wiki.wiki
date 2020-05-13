@@ -10,8 +10,6 @@
 * [structured-headers](https://github.com/gapple/structured-headers) - PHP
 * [shhh](https://github.com/mnot/shhh) - Python
 * [http-structured-headers](https://github.com/phluid61/http-structured-headers) - Ruby
-* [http-structured-headers](https://github.com/phluid61/http-structured-headers) - Ruby
-* [structured-fields](https://github.com/reschke/structured-fields) - Java
 
 ## Adopting Headers
 
