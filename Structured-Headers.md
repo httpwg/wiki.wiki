@@ -4,7 +4,7 @@
 
 *Note also the [test suite](https://github.com/httpwg/structured-header-tests)*
 
-* [Chrome](https://cs.chromium.org/chromium/src/content/browser/web_package/signed_exchange_signature_header_field.cc?l=33) has a partial implementation as part of its Web Packaging work
+* [Chrome's structured_headers.cc](https://source.chromium.org/chromium/chromium/src/+/master:net/http/structured_headers.cc) - C++
 * [Cowlib's cow_http_struct_hd](https://github.com/ninenines/cowlib/blob/master/src/cow_http_struct_hd.erl) - Erlang
 * [structured-header](https://evertpot.com/structured-header-parser/) - JavaScript
 * [structured-headers](https://github.com/gapple/structured-headers) - PHP
