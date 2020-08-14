@@ -11,3 +11,4 @@ This page lists testing resources for HTTP implementations, to help find conform
 * [Structured Header Tests](https://github.com/httpwg/structured-header-tests) - parsing and serialisation tests; Open Source
 * [WebServer Tester](https://github.com/ibnesayeed/webserver-tester) - Server tests with CLI and Web UI; Open Source
 * [Daft](https://github.com/measurement-factory/daft) - Framework for testing; Open Source
+* [Web Platform Tests](https://web-platform-tests.org) - Specifically, [Fetch](https://wpt.fyi/results/fetch?label=experimental&label=master&aligned)
