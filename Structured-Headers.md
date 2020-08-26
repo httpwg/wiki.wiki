@@ -12,6 +12,7 @@
 * [http-structured-headers](https://github.com/phluid61/http-structured-headers) - Ruby
 * [structured-fields](https://github.com/reschke/structured-fields) - Java
 * [httpsfv](https://github.com/dunglas/httpsfv) - Go
+* (sfv)(https://github.com/undef1nd/sfv) - Rust
 
 ## Adopting Headers
 
