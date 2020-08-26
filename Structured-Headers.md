@@ -11,9 +11,12 @@
 * [http_sfv](https://github.com/mnot/http_sfv) - Python
 * [http-structured-headers](https://github.com/phluid61/http-structured-headers) - Ruby
 * [structured-fields](https://github.com/reschke/structured-fields) - Java
+* [httpsfv](https://github.com/dunglas/httpsfv) - Go
 
 ## Adopting Headers
 
 * [Signature](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html#signature-header)
 * [Accept-Signature](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html#accept-signature)
-* [Sec-Metadata](https://github.com/mikewest/sec-metadata)
+* [Sec-Metadata](https://github.com/w3c/webappsec-fetch-metadata)
+* [Vulcain](https://vulcain.rocks)
+* [Prefer-Push](https://tools.ietf.org/html/draft-pot-prefer-push)
