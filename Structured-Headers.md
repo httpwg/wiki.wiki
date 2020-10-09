@@ -6,6 +6,7 @@
 
 * [Chrome's structured_headers.cc](https://source.chromium.org/chromium/chromium/src/+/master:net/http/structured_headers.cc) - C++
 * [Cowlib's cow_http_struct_hd](https://github.com/ninenines/cowlib/blob/master/src/cow_http_struct_hd.erl) - Erlang
+* [structured-field-values](https://github.com/Jxck/structured-field-values) - JavaScript
 * [structured-header](https://evertpot.com/structured-header-parser/) - JavaScript
 * [structured-fields](https://github.com/gapple/structured-fields) - PHP
 * [http_sfv](https://github.com/mnot/http_sfv) - Python
