@@ -66,6 +66,6 @@ Because errors can be and have been introduced by the RFC Editor, we **strongly 
 
 4. Return to step 1 until you and the RFC Editor are both satisfied that the document has no issues.
 
-5. Generate text and HTML versions (e.g., `make draft-ietf-httpbis-mydraft.[txt,xml]` of the specification and verify that there are no rendering issues.
+5. Generate text and HTML versions (e.g., `make draft-ietf-httpbis-mydraft.[txt,xml]`) of the specification and verify that there are no rendering issues.
 
 6. Once you are certain there are no issues remaining, respond to the RFC Editor's e-mail and explicitly approve publication (e.g., "I approve publication").
