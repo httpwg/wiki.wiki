@@ -6,6 +6,8 @@ The canonical format for RFCs is now XML. However, we recommend authoring in Mar
 
 See [this cheatsheet](https://github.com/cabo/kramdown-rfc2629/wiki/Syntax) for details of that syntax.
 
+You can of course use any text editor; however, we encourage using one that supports [EditorConfig](https://editorconfig.org).
+
 # CI
 
 We use [Martin Thomson's I-D template](https://github.com/martinthomson/i-d-template) for most of our specification repos. It uses CI to automatically build text and HTML versions of the draft(s) on the `gh-pages` branch so that they can be referenced. 
