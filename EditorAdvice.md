@@ -7,7 +7,7 @@ Once you've been appointed as an editor by the Chairs, your first task will be t
 1. Send your GitHub username to the Chairs if you're not already a member of the `Editors` team, and they'll add you.
 2. Create a PR with your new draft added to the root directory of the repo, with a name in the format `draft-ietf-httbis-NAME.md` (assuming you're using Markdown; see "Editing Formats" below).
 3. Ask for review by the Chairs to make sure everything is in order.
-4. Once it's ready, follow the instructions in `SUBMITTING.md`.
+4. Once it's merged by the Chairs, follow the instructions in `SUBMITTING.md` to publish your `-00`.
 
 Usually, a `-00` draft has few, if any, differences from the draft that was adopted, to serve as a stable basis for future diffs. By convention, however, we add a section to the top of our drafts with links for the convenience of readers; e.g.,
 
@@ -34,7 +34,7 @@ You can of course use any text editor; however, we encourage using one that supp
 
 ## Repo Etiquette
 
-You can use PRs to manage your edits, or you can commit directly to the `master` (soon to be `main`, hopefully) branch. Please refrain from making edits to drafts other than your own, even if you feel they are helpful. Of course, you can propose changes with PRs, just as any other participant can.
+You can use PRs to manage your edits, or you can commit directly to the `main` branch. Please refrain from making edits to drafts other than your own, even if you feel they are helpful. Of course, you can propose changes with PRs, just as any other participant can.
 
 Likewise, please refrain from making edits to the repository administrative files (e.g., `README.md`), adding labels, etc. without consulting the Chairs.
 
