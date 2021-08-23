@@ -42,6 +42,17 @@ Likewise, please refrain from making edits to the repository administrative file
 
 We use [Martin Thomson's I-D template](https://github.com/martinthomson/i-d-template) for most of our specification repos. It uses CI to automatically build text and HTML versions of the draft(s) on the `gh-pages` branch so that they can be referenced. 
 
+Note that on the `http-extensions` repo, `make lint` will run [rfc-http-validate](https://github.com/mnot/rfc-http-validate). That will assure that all `artwork` and `sourcecode` blocks with a type of `http-message` are proper HTTP messages -- either complete or partial (e.g., just headers).
+
+In the markdown syntax, you can flag sections for validation like this:
+
+    ~~~ http-message
+    Foo-Header: bar
+    Bar-Header: baz
+    ~~~
+
+If you use [Structured Fields](https://httpwg.org/specs/rfc8941.html), add the fields your specification defines to `sf.json` to validate their basic syntax.
+
 ## Working Group Last Call
 
 Once you and the chair(s) agree that the document is ready, the chair(s) will announce Working Group Last Call (WGLC).
