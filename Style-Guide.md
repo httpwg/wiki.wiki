@@ -1,4 +1,20 @@
 
+## Header and Trailer Fields
+
+## Methods
+
+Just use the bare method name (without quotes or emphasis); e.g.,
+
+~~~
+Send a request with the GET method.
+~~~
+
+Stating that it is a HTTP method is optional; this is equally acceptable:
+
+~~~
+Send a GET request.
+~~~
+
 
 ## Status Codes
 
