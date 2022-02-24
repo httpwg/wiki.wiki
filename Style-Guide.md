@@ -1,6 +1,11 @@
 
 ## Header and Trailer Fields
 
+## Content
+
+Use 'content', not 'body'.
+
+
 ## Methods
 
 Just use the bare method name (without quotes or emphasis); e.g.,
