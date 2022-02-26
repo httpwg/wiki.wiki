@@ -1,5 +1,18 @@
 
+This page collects guidance for HTTP specification editors, to promote consistency and ease of use for the document set. See also the [RFC Editor style guide](https://www.rfc-editor.org/styleguide/).
+
+
 ## Header and Trailer Fields
+
+When defining a field, the first instance should be quoted; e.g.,
+
+~~~ markdown
+This document defines the "Foo" response header field.
+~~~
+
+If the field is specific to headers, trailers, requests, and/or responses, the definition should include the relevant terms, as above.
+
+Subsequent occurrences should be unquoted, but always be followed by "field", "header field", or "trailer field" as appropriate.
 
 ## Content
 
