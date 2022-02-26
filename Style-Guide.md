@@ -50,6 +50,12 @@ The following are useful tips for reducing the amount of editing that the RPC ne
 
 ### Registries
 
+When referring to an IANA registry, quote its name. For example,
+
+~~~ markdown
+The Foo header field has been registered in the "Hypertext Transfer Protocol (HTTP) Field Name Registry".
+~~~
+
 Create registry entries as Definition Lists. For example,
 
 ~~~ markdown
