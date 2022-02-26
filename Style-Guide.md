@@ -14,6 +14,22 @@ If the field is specific to headers, trailers, requests, and/or responses, the d
 
 Subsequent occurrences should be unquoted, but always be followed by "field", "header field", or "trailer field" as appropriate.
 
+### Structured Fields
+
+Most HTTP headers defined by the Working Group should be [Structured Fields](). This isn't an official policy, but many folks argue for them. 
+
+When specifying a Structured Field in prose, define it in terms of the data structures in that specification; for example:
+
+~~~ markdown
+The Foo header field is a List (see {{Section 3.1 of STRUCTURED-FIELDS}} 
+of Integers (see {{Section 3.1.1 of STRUCTURED-FIELDS}}).
+~~~
+
+All such references should be in Section 3 of the Structured Fields specification, **not** Section 4.
+
+Only use the ABNF rule names (e.g., `sf-list`) if defining ABNF for your field.
+
+
 ## Content
 
 Use 'content', not 'body'.
