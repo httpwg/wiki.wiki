@@ -1,5 +1,7 @@
 _This page captures general advice to document editors about working with IETF tools and processes._
 
+**See also the [Style Guide](Style-Guide)**.
+
 ## Getting Started
 
 Once you've been appointed as an editor by the Chairs, your first task will be to get a `-00` draft published. 
