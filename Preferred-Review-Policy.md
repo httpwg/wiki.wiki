@@ -3,7 +3,7 @@ We respectfully ask that Area Directors and Directorate reviewers adhere to the 
 
 1. Reviews should be in the [IETF Comments Markdown Format](https://github.com/mnot/ietf-comments/blob/main/format.md). This allows us to easily create issues for them. Please validate your review using the [tool](https://pypi.org/project/ietf-comments/) before submission.
 
-2. Please check the [issues list](https://github.com/httpwg/http-extensions/issues) for similar issues to avoid duplication (we will update it as reviews are submitted). In particular, please do not substantially duplicate another reviewer's comment. If you'd like to support another review's suggestion, the appropriate place to do so is in the corresponding issue.
+2. Please check the [issues list](https://github.com/httpwg/http-extensions/issues) (including closed issues) for similar issues to avoid duplication (we will update it as reviews are submitted). In particular, please do not substantially duplicate another reviewer's comment. If you'd like to support another review's suggestion, the appropriate place to do so is in the corresponding issue.
 
 3. If you find a serious concern (e.g., a blocking issue, a DISCUSS), please clearly indicate how you think it can be resolved.
 
