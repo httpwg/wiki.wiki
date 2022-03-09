@@ -5,7 +5,7 @@ We respectfully ask that Area Directors and Directorate reviewers adhere to the 
 
 2. Please check the [issues list](https://github.com/httpwg/http-extensions/issues) for similar issues to avoid duplication (we will update it as reviews are submitted). In particular, please do not substantially duplicate another reviewer's comment. If you'd like to support another review's suggestion, the appropriate place to do so is in the corresponding issue.
 
-3. If you find a serious concern (e.g., a blocking issue, a DISCUSS), please clearly indicate what you believe will resolve the issue.
+3. If you find a serious concern (e.g., a blocking issue, a DISCUSS), please clearly indicate how you think it can be resolved.
 
 4. Please refrain from making observations or asking questions that are not related to your review responsibilities in the review itself. Communication with the authors and/or Working Group is more appropriate for these interactions.
 
