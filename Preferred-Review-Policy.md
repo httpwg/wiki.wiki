@@ -7,8 +7,6 @@ We respectfully ask that Area Directors and Directorate reviewers adhere to the 
 
 3. If you find a serious concern (e.g., a blocking issue, a DISCUSS), please clearly indicate how you think it can be resolved.
 
-4. Please refrain from making observations or asking questions that are not related to your review responsibilities in the review itself. Communication with the authors and/or Working Group is more appropriate for these interactions.
-
-5. If you wish to make editorial corrections or suggestions, please do so either in a separate document that is linked from your review, or as a Pull Request to our [repository](https://github.com/httpwg/http-extensions/). Please make separate Pull Requests for suggestions in each section of the document. Such editorial suggestions may or may not be acted upon, but please do not expect an explicit response or discussion of them.
+4. If you wish to make editorial corrections or suggestions, please do so either in a separate document that is linked from your review, or as a Pull Request to our [repository](https://github.com/httpwg/http-extensions/). Please make separate Pull Requests for suggestions in each section of the document. Such editorial suggestions may or may not be acted upon, but please do not expect an explicit response or discussion of them.
 
 Following these guidelines will allow us to publish a high-quality technical document without unreasonably burdening the editors. Thank you!
