@@ -1,1 +1,0 @@
-_Drafts being considered for adoption have been moved to [this issue queue](https://github.com/httpwg/admin/issues?q=is%3Aissue+is%3Aopen+label%3Aadoption)_.
