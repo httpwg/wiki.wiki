@@ -1,6 +1,9 @@
-_This page captures general advice to document editors about working with IETF tools and processes._
+_This page gives advice about tools and formats for document editors._
 
-**See also the [Style Guide](Style-Guide)**.
+**See also:**
+
+* The [Style Guide](Style-Guide)
+* [Post Working Group Process](https://github.com/httpwg/wiki/wiki/Editors:--Post-Working-Group-Process) guidelines
 
 ## Getting Started
 
