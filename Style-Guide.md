@@ -1,1 +1,0 @@
-See [the HTTP Editorial Style Guide](https://github.com/httpwg/admin/blob/main/style-guide.md).
