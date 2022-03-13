@@ -45,7 +45,7 @@ Area Directors may also request _directorate reviews_, which are done by volunte
 
 The chairs will create issues for all AD and directorate comments in the repository, and will assign purely editorial ones to you. The Working Group will address design (i.e., non-editorial) issues and work with you to incorporate any updates. That said, as a document author, it helps if you take an active role in these discussions -- especially if ADs or directorate reviewers raise questions that you can answer.
 
-In all cases, an Area Director's word is not law; if you believe that they are incorrect, don't have all of the context, or are going against consensus established in the WG, this should be said.
+In all cases, an Area Director's word is not law; if you believe that they are incorrect, don't have all of the context, or are going against consensus established in the WG, this should be said. See also the [IESG's perspective](https://www.ietf.org/about/groups/iesg/statements/handling-ballot-positions/) on how they handle ballot positions.
 
 IESG evaluation may take some time; most ADs will read the document, and have a number of other documents they'll be processing in parallel. Keep an eye on your document's datatracker status page to see when it's on the agenda for a call; generally, they'll send most feedback right before it.
 
