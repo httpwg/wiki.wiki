@@ -1,4 +1,4 @@
-*This page tracks adoption and implementation of [Structured Field Values](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html). Please add yours below.*
+*This page tracks adoption and implementation of [Structured Field Values](https://datatracker.ietf.org/doc/rfc8941/). Please add yours below.*
 
 ## Implementations
 
