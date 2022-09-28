@@ -22,6 +22,7 @@
   * [structured-header](https://evertpot.com/structured-header-parser/)
 * PHP
   * [gapple/structured-fields](https://github.com/gapple/structured-fields)
+  * [bakame-php/http-structured-fields](https://github.com/bakame-php/http-structured-fields)
 * Python
   * [http_sfv](https://github.com/mnot/http_sfv)
 * Ruby
