@@ -25,6 +25,7 @@
   * [bakame-php/http-structured-fields](https://github.com/bakame-php/http-structured-fields)
 * Python
   * [http_sfv](https://github.com/mnot/http_sfv)
+  * [http-sf](https://github.com/mnot/http-sf)
 * Ruby
   * [http-structured-headers](https://github.com/phluid61/http-structured-headers)
 * Rust
