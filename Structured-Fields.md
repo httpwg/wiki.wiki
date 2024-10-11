@@ -8,6 +8,7 @@
   * [StructuredFieldValues](https://github.com/drivenet/StructuredFieldValues)
 * C
   * [ls-sfparser](https://github.com/litespeedtech/ls-sfparser)
+  * [ngtcp2/sfparse](https://github.com/ngtcp2/sfparse)
 * C++
   * [Chrome's structured_headers.cc](https://source.chromium.org/chromium/chromium/src/+/master:net/http/structured_headers.cc)
 * Erlang
