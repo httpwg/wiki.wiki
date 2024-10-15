@@ -20,7 +20,7 @@
   * [structured-fields](https://github.com/reschke/structured-fields)
 * JavaScript
   * [structured-field-values](https://github.com/Jxck/structured-field-values) - ([online demo](https://jxck.github.io/structured-field-values/demo.html))
-  * [structured-header](https://evertpot.com/structured-header-parser/)
+  * [structured-headers](https://www.npmjs.com/package/structured-headers)
 * PHP
   * [gapple/structured-fields](https://github.com/gapple/structured-fields)
   * [bakame-php/http-structured-fields](https://github.com/bakame-php/http-structured-fields)
