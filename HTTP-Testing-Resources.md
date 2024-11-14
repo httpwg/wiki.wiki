@@ -13,3 +13,10 @@ This page lists testing resources for HTTP implementations, to help find conform
 * [WebServer Tester](https://github.com/ibnesayeed/webserver-tester) - Server tests with CLI and Web UI; Open Source
 * [Daft](https://github.com/measurement-factory/daft) - Framework for testing; Open Source
 * [Web Platform Tests](https://web-platform-tests.org) - Specifically, [Fetch](https://wpt.fyi/results/fetch?label=experimental&label=master&aligned)
+
+
+## Implementation-Specific Tests
+
+These tests are specific to implementations, and are listed here to encourage convergence and information sharing.
+
+* [HAProxy tests](https://github.com/haproxy/haproxy/tree/master/reg-tests)
