@@ -31,5 +31,6 @@
   * [http-structured-headers](https://github.com/phluid61/http-structured-headers)
 * Rust
   * [sfv](https://github.com/undef1nd/sfv) (Used in Firefox)
+  * [sfparse-rs](https://github.com/ngtcp2/sfparse-rs)
 * Swift
   * [swift-http-structured-headers](https://github.com/apple/swift-http-structured-headers)
